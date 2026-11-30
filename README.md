@@ -2,7 +2,9 @@
 
 A prototype for the course International Financial Management
 
-**Group members:** Abdullah Bin Waris, Rao Daniyal Ahmed & Zaid
+**Group members:** Abdullah Bin Waris, Rao Daniyal Ahmed & Zaid Ali
+
+**Live website:** https://project-apex-26.github.io/apex_detailing/ | **Presentation:** `Apex_Detailing_Startup_Plan.pptx`
 
 ## Business idea
 
@@ -85,4 +87,6 @@ About 70% of our materials (coatings, polishes, chemicals) are imported and pric
 
 ## Live website
 
-After enabling GitHub Pages (Settings → Pages → Deploy from a branch, root folder), the site is available at https://stdrao19946-code.github.io/apex_detailing/.
+After enabling GitHub Pages (Settings → Pages → Deploy from a branch, root folder), the site is available at https://project-apex-26.github.io/apex_detailing/.
+
+Repository: https://github.com/project-apex-26/apex_detailing
